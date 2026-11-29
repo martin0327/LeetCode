@@ -591,6 +591,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0332-reconstruct-itinerary](https://github.com/martin0327/LeetCode/tree/main/0332-reconstruct-itinerary/) | undefined |
+| [2198-process-restricted-friend-requests](https://github.com/martin0327/LeetCode/tree/main/2198-process-restricted-friend-requests/) | undefined |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1001,4 +1002,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0851-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
+## Union Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2198-process-restricted-friend-requests](https://github.com/martin0327/LeetCode/tree/main/2198-process-restricted-friend-requests/) | undefined |
 <!---LeetCode Topics End-->
