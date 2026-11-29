@@ -70,6 +70,7 @@
 | [0853-car-fleet](https://github.com/martin0327/LeetCode/tree/main/0853-car-fleet/) | Medium |
 | [0861-flipping-an-image](https://github.com/martin0327/LeetCode/tree/main/0861-flipping-an-image/) | undefined |
 | [0877-stone-game](https://github.com/martin0327/LeetCode/tree/main/0877-stone-game/) | Medium |
+| [0881-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0881-loud-and-rich/) | undefined |
 | [0912-random-pick-with-weight](https://github.com/martin0327/LeetCode/tree/main/0912-random-pick-with-weight/) | undefined |
 | [1140-stone-game-ii](https://github.com/martin0327/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
 | [1260-shift-2d-grid](https://github.com/martin0327/LeetCode/tree/main/1260-shift-2d-grid/) | Easy |
@@ -581,6 +582,7 @@
 | [0733-flood-fill](https://github.com/martin0327/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [0774-maximum-depth-of-n-ary-tree](https://github.com/martin0327/LeetCode/tree/main/0774-maximum-depth-of-n-ary-tree/) | undefined |
 | [0851-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
+| [0881-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0881-loud-and-rich/) | undefined |
 | [1306-jump-game-iii](https://github.com/martin0327/LeetCode/tree/main/1306-jump-game-iii/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/martin0327/LeetCode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/martin0327/LeetCode/tree/main/3310-remove-methods-from-project/) | Medium |
@@ -591,6 +593,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0332-reconstruct-itinerary](https://github.com/martin0327/LeetCode/tree/main/0332-reconstruct-itinerary/) | undefined |
+| [0881-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0881-loud-and-rich/) | undefined |
 | [2198-process-restricted-friend-requests](https://github.com/martin0327/LeetCode/tree/main/2198-process-restricted-friend-requests/) | undefined |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
@@ -867,6 +870,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0851-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
+| [0881-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0881-loud-and-rich/) | undefined |
 | [3620-network-recovery-pathways](https://github.com/martin0327/LeetCode/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Shortest Path
 | Problem Name | Difficulty |
@@ -1006,4 +1010,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2198-process-restricted-friend-requests](https://github.com/martin0327/LeetCode/tree/main/2198-process-restricted-friend-requests/) | undefined |
+## 有向无环图
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0881-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0881-loud-and-rich/) | undefined |
 <!---LeetCode Topics End-->
