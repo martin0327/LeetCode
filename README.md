@@ -71,6 +71,7 @@
 | [0861-flipping-an-image](https://github.com/martin0327/LeetCode/tree/main/0861-flipping-an-image/) | undefined |
 | [0877-stone-game](https://github.com/martin0327/LeetCode/tree/main/0877-stone-game/) | Medium |
 | [0881-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0881-loud-and-rich/) | undefined |
+| [0882-peak-index-in-a-mountain-array](https://github.com/martin0327/LeetCode/tree/main/0882-peak-index-in-a-mountain-array/) | undefined |
 | [0912-random-pick-with-weight](https://github.com/martin0327/LeetCode/tree/main/0912-random-pick-with-weight/) | undefined |
 | [1140-stone-game-ii](https://github.com/martin0327/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
 | [1260-shift-2d-grid](https://github.com/martin0327/LeetCode/tree/main/1260-shift-2d-grid/) | Easy |
@@ -703,6 +704,7 @@
 | [0754-reach-a-number](https://github.com/martin0327/LeetCode/tree/main/0754-reach-a-number/) | Medium |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/martin0327/LeetCode/tree/main/0793-preimage-size-of-factorial-zeroes-function/) | Hard |
 | [0825-friends-of-appropriate-ages](https://github.com/martin0327/LeetCode/tree/main/0825-friends-of-appropriate-ages/) | Medium |
+| [0882-peak-index-in-a-mountain-array](https://github.com/martin0327/LeetCode/tree/main/0882-peak-index-in-a-mountain-array/) | undefined |
 | [0912-random-pick-with-weight](https://github.com/martin0327/LeetCode/tree/main/0912-random-pick-with-weight/) | undefined |
 | [3161-block-placement-queries](https://github.com/martin0327/LeetCode/tree/main/3161-block-placement-queries/) | Hard |
 | [3312-sorted-gcd-pair-queries](https://github.com/martin0327/LeetCode/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
@@ -1014,4 +1016,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0881-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0881-loud-and-rich/) | undefined |
+## 三分查找
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0882-peak-index-in-a-mountain-array](https://github.com/martin0327/LeetCode/tree/main/0882-peak-index-in-a-mountain-array/) | undefined |
 <!---LeetCode Topics End-->
