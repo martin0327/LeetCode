@@ -759,6 +759,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0685-redundant-connection-ii](https://github.com/martin0327/LeetCode/tree/main/0685-redundant-connection-ii/) | Hard |
+| [2076-process-restricted-friend-requests](https://github.com/martin0327/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2685-count-the-number-of-complete-components](https://github.com/martin0327/LeetCode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/martin0327/LeetCode/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
 | [3887-incremental-even-weighted-cycle-queries](https://github.com/martin0327/LeetCode/tree/main/3887-incremental-even-weighted-cycle-queries/) | Hard |
@@ -767,6 +768,7 @@
 | ------- | ------- |
 | [0685-redundant-connection-ii](https://github.com/martin0327/LeetCode/tree/main/0685-redundant-connection-ii/) | Hard |
 | [0851-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
+| [2076-process-restricted-friend-requests](https://github.com/martin0327/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2685-count-the-number-of-complete-components](https://github.com/martin0327/LeetCode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/martin0327/LeetCode/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/martin0327/LeetCode/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
