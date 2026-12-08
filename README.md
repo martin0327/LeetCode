@@ -73,6 +73,7 @@
 | [0877-stone-game](https://github.com/martin0327/LeetCode/tree/main/0877-stone-game/) | Medium |
 | [0881-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0881-loud-and-rich/) | undefined |
 | [0882-peak-index-in-a-mountain-array](https://github.com/martin0327/LeetCode/tree/main/0882-peak-index-in-a-mountain-array/) | undefined |
+| [0883-projection-area-of-3d-shapes](https://github.com/martin0327/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 | [0912-random-pick-with-weight](https://github.com/martin0327/LeetCode/tree/main/0912-random-pick-with-weight/) | undefined |
 | [1140-stone-game-ii](https://github.com/martin0327/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
 | [1260-shift-2d-grid](https://github.com/martin0327/LeetCode/tree/main/1260-shift-2d-grid/) | Easy |
@@ -210,6 +211,7 @@
 | [0794-valid-tic-tac-toe-state](https://github.com/martin0327/LeetCode/tree/main/0794-valid-tic-tac-toe-state/) | Medium |
 | [0832-flipping-an-image](https://github.com/martin0327/LeetCode/tree/main/0832-flipping-an-image/) | Easy |
 | [0861-flipping-an-image](https://github.com/martin0327/LeetCode/tree/main/0861-flipping-an-image/) | undefined |
+| [0883-projection-area-of-3d-shapes](https://github.com/martin0327/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 | [1260-shift-2d-grid](https://github.com/martin0327/LeetCode/tree/main/1260-shift-2d-grid/) | Easy |
 | [1861-rotating-the-box](https://github.com/martin0327/LeetCode/tree/main/1861-rotating-the-box/) | Medium |
 | [1914-cyclically-rotating-a-grid](https://github.com/martin0327/LeetCode/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
@@ -335,6 +337,7 @@
 | [0856-consecutive-numbers-sum](https://github.com/martin0327/LeetCode/tree/main/0856-consecutive-numbers-sum/) | undefined |
 | [0866-prime-palindrome](https://github.com/martin0327/LeetCode/tree/main/0866-prime-palindrome/) | Medium |
 | [0877-stone-game](https://github.com/martin0327/LeetCode/tree/main/0877-stone-game/) | Medium |
+| [0883-projection-area-of-3d-shapes](https://github.com/martin0327/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 | [0912-random-pick-with-weight](https://github.com/martin0327/LeetCode/tree/main/0912-random-pick-with-weight/) | undefined |
 | [0913-random-flip-matrix](https://github.com/martin0327/LeetCode/tree/main/0913-random-flip-matrix/) | undefined |
 | [1140-stone-game-ii](https://github.com/martin0327/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
@@ -692,6 +695,7 @@
 | [0391-perfect-rectangle](https://github.com/martin0327/LeetCode/tree/main/0391-perfect-rectangle/) | Hard |
 | [0593-valid-square](https://github.com/martin0327/LeetCode/tree/main/0593-valid-square/) | Medium |
 | [0836-rectangle-overlap](https://github.com/martin0327/LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
+| [0883-projection-area-of-3d-shapes](https://github.com/martin0327/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 | [1401-circle-and-rectangle-overlapping](https://github.com/martin0327/LeetCode/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 ## Sweep Line
 | Problem Name | Difficulty |
