@@ -69,6 +69,7 @@
 | [0851-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
 | [0853-car-fleet](https://github.com/martin0327/LeetCode/tree/main/0853-car-fleet/) | Medium |
 | [0861-flipping-an-image](https://github.com/martin0327/LeetCode/tree/main/0861-flipping-an-image/) | undefined |
+| [0870-advantage-shuffle](https://github.com/martin0327/LeetCode/tree/main/0870-advantage-shuffle/) | Medium |
 | [0877-stone-game](https://github.com/martin0327/LeetCode/tree/main/0877-stone-game/) | Medium |
 | [0881-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0881-loud-and-rich/) | undefined |
 | [0882-peak-index-in-a-mountain-array](https://github.com/martin0327/LeetCode/tree/main/0882-peak-index-in-a-mountain-array/) | undefined |
@@ -388,6 +389,7 @@
 | [0409-longest-palindrome](https://github.com/martin0327/LeetCode/tree/main/0409-longest-palindrome/) | undefined |
 | [0410-split-array-largest-sum](https://github.com/martin0327/LeetCode/tree/main/0410-split-array-largest-sum/) | undefined |
 | [0738-monotone-increasing-digits](https://github.com/martin0327/LeetCode/tree/main/0738-monotone-increasing-digits/) | Medium |
+| [0870-advantage-shuffle](https://github.com/martin0327/LeetCode/tree/main/0870-advantage-shuffle/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/martin0327/LeetCode/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/martin0327/LeetCode/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/martin0327/LeetCode/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
@@ -433,6 +435,7 @@
 | [0825-friends-of-appropriate-ages](https://github.com/martin0327/LeetCode/tree/main/0825-friends-of-appropriate-ages/) | Medium |
 | [0833-find-and-replace-in-string](https://github.com/martin0327/LeetCode/tree/main/0833-find-and-replace-in-string/) | Medium |
 | [0853-car-fleet](https://github.com/martin0327/LeetCode/tree/main/0853-car-fleet/) | Medium |
+| [0870-advantage-shuffle](https://github.com/martin0327/LeetCode/tree/main/0870-advantage-shuffle/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/martin0327/LeetCode/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1340-jump-game-v](https://github.com/martin0327/LeetCode/tree/main/1340-jump-game-v/) | Hard |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/martin0327/LeetCode/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
@@ -482,6 +485,7 @@
 | [0825-friends-of-appropriate-ages](https://github.com/martin0327/LeetCode/tree/main/0825-friends-of-appropriate-ages/) | Medium |
 | [0832-flipping-an-image](https://github.com/martin0327/LeetCode/tree/main/0832-flipping-an-image/) | Easy |
 | [0861-flipping-an-image](https://github.com/martin0327/LeetCode/tree/main/0861-flipping-an-image/) | undefined |
+| [0870-advantage-shuffle](https://github.com/martin0327/LeetCode/tree/main/0870-advantage-shuffle/) | Medium |
 | [1861-rotating-the-box](https://github.com/martin0327/LeetCode/tree/main/1861-rotating-the-box/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/martin0327/LeetCode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/martin0327/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
