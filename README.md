@@ -332,6 +332,7 @@
 | [0829-consecutive-numbers-sum](https://github.com/martin0327/LeetCode/tree/main/0829-consecutive-numbers-sum/) | Hard |
 | [0836-rectangle-overlap](https://github.com/martin0327/LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
 | [0856-consecutive-numbers-sum](https://github.com/martin0327/LeetCode/tree/main/0856-consecutive-numbers-sum/) | undefined |
+| [0866-prime-palindrome](https://github.com/martin0327/LeetCode/tree/main/0866-prime-palindrome/) | Medium |
 | [0877-stone-game](https://github.com/martin0327/LeetCode/tree/main/0877-stone-game/) | Medium |
 | [0912-random-pick-with-weight](https://github.com/martin0327/LeetCode/tree/main/0912-random-pick-with-weight/) | undefined |
 | [0913-random-flip-matrix](https://github.com/martin0327/LeetCode/tree/main/0913-random-flip-matrix/) | undefined |
@@ -895,6 +896,7 @@
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0866-prime-palindrome](https://github.com/martin0327/LeetCode/tree/main/0866-prime-palindrome/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/martin0327/LeetCode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/martin0327/LeetCode/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/martin0327/LeetCode/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
@@ -1023,4 +1025,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0882-peak-index-in-a-mountain-array](https://github.com/martin0327/LeetCode/tree/main/0882-peak-index-in-a-mountain-array/) | undefined |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0866-prime-palindrome](https://github.com/martin0327/LeetCode/tree/main/0866-prime-palindrome/) | Medium |
 <!---LeetCode Topics End-->
