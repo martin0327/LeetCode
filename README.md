@@ -145,6 +145,7 @@
 | [3886-sum-of-sortable-integers](https://github.com/martin0327/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3912-valid-elements-in-an-array](https://github.com/martin0327/LeetCode/tree/main/3912-valid-elements-in-an-array/) | Easy |
 | [3981-jump-game-ix](https://github.com/martin0327/LeetCode/tree/main/3981-jump-game-ix/) | undefined |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/martin0327/LeetCode/tree/main/4101-maximum-product-of-three-elements-after-one-replacement/) | undefined |
 | [4216-weighted-word-mapping](https://github.com/martin0327/LeetCode/tree/main/4216-weighted-word-mapping/) | undefined |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -368,6 +369,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/martin0327/LeetCode/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/martin0327/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/martin0327/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/martin0327/LeetCode/tree/main/4101-maximum-product-of-three-elements-after-one-replacement/) | undefined |
 | [4128-total-waviness-of-numbers-in-range-ii](https://github.com/martin0327/LeetCode/tree/main/4128-total-waviness-of-numbers-in-range-ii/) | undefined |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -419,6 +421,7 @@
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/martin0327/LeetCode/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/martin0327/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/martin0327/LeetCode/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/martin0327/LeetCode/tree/main/4101-maximum-product-of-three-elements-after-one-replacement/) | undefined |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -467,6 +470,7 @@
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/martin0327/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/martin0327/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3913-sort-vowels-by-frequency](https://github.com/martin0327/LeetCode/tree/main/3913-sort-vowels-by-frequency/) | Medium |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/martin0327/LeetCode/tree/main/4101-maximum-product-of-three-elements-after-one-replacement/) | undefined |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
