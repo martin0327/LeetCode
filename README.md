@@ -383,6 +383,7 @@
 | [0690-employee-importance](https://github.com/martin0327/LeetCode/tree/main/0690-employee-importance/) | Medium |
 | [0733-flood-fill](https://github.com/martin0327/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [0774-maximum-depth-of-n-ary-tree](https://github.com/martin0327/LeetCode/tree/main/0774-maximum-depth-of-n-ary-tree/) | undefined |
+| [0922-possible-bipartition](https://github.com/martin0327/LeetCode/tree/main/0922-possible-bipartition/) | undefined |
 | [1306-jump-game-iii](https://github.com/martin0327/LeetCode/tree/main/1306-jump-game-iii/) | Medium |
 | [1345-jump-game-iv](https://github.com/martin0327/LeetCode/tree/main/1345-jump-game-iv/) | Hard |
 | [2685-count-the-number-of-complete-components](https://github.com/martin0327/LeetCode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -601,6 +602,7 @@
 | [0774-maximum-depth-of-n-ary-tree](https://github.com/martin0327/LeetCode/tree/main/0774-maximum-depth-of-n-ary-tree/) | undefined |
 | [0851-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
 | [0881-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0881-loud-and-rich/) | undefined |
+| [0922-possible-bipartition](https://github.com/martin0327/LeetCode/tree/main/0922-possible-bipartition/) | undefined |
 | [1306-jump-game-iii](https://github.com/martin0327/LeetCode/tree/main/1306-jump-game-iii/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/martin0327/LeetCode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/martin0327/LeetCode/tree/main/3310-remove-methods-from-project/) | Medium |
@@ -612,6 +614,7 @@
 | ------- | ------- |
 | [0332-reconstruct-itinerary](https://github.com/martin0327/LeetCode/tree/main/0332-reconstruct-itinerary/) | undefined |
 | [0881-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0881-loud-and-rich/) | undefined |
+| [0922-possible-bipartition](https://github.com/martin0327/LeetCode/tree/main/0922-possible-bipartition/) | undefined |
 | [2198-process-restricted-friend-requests](https://github.com/martin0327/LeetCode/tree/main/2198-process-restricted-friend-requests/) | undefined |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
@@ -1031,6 +1034,7 @@
 ## Union Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0922-possible-bipartition](https://github.com/martin0327/LeetCode/tree/main/0922-possible-bipartition/) | undefined |
 | [2198-process-restricted-friend-requests](https://github.com/martin0327/LeetCode/tree/main/2198-process-restricted-friend-requests/) | undefined |
 ## 有向无环图
 | Problem Name | Difficulty |
@@ -1044,4 +1048,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0866-prime-palindrome](https://github.com/martin0327/LeetCode/tree/main/0866-prime-palindrome/) | Medium |
+## 图的着色
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0922-possible-bipartition](https://github.com/martin0327/LeetCode/tree/main/0922-possible-bipartition/) | undefined |
+## 二分图
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0922-possible-bipartition](https://github.com/martin0327/LeetCode/tree/main/0922-possible-bipartition/) | undefined |
 <!---LeetCode Topics End-->
