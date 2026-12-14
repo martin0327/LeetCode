@@ -1,7 +1,7 @@
 class Solution {
 public:
     int countPyramids(vector<vector<int>>& a) {
-        int n = a.size(), m = a[0].size();
+        int n = a.size(), m = a[0].size(), ans = 0;
         auto pre = a, suf = a;
         for (int i=0; i<n; i++) {
             for (int j=1; j<m; j++) {
@@ -11,16 +11,14 @@ public:
                 if (a[i][j]) suf[i][j] += suf[i][j+1];
             }
         }
-        int ans = 0;
         vector<int> dp(m);
         auto f = [&] (int i, int j) {
             if (!a[i][j]) dp[j] = 0;
             else {
                 auto l = pre[i][j];
                 auto r = suf[i][j];
-                int t = min(min(l,r)-1, dp[j]);
-                ans += t;
-                dp[j] = t + 1;
+                dp[j] = min(min(l,r), dp[j]+1);
+                ans += dp[j] - 1;
             }
         };
         for (int i=0; i<n; i++) {
