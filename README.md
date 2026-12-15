@@ -75,6 +75,7 @@
 | [0882-peak-index-in-a-mountain-array](https://github.com/martin0327/LeetCode/tree/main/0882-peak-index-in-a-mountain-array/) | undefined |
 | [0883-projection-area-of-3d-shapes](https://github.com/martin0327/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 | [0892-surface-area-of-3d-shapes](https://github.com/martin0327/LeetCode/tree/main/0892-surface-area-of-3d-shapes/) | Easy |
+| [0893-groups-of-special-equivalent-strings](https://github.com/martin0327/LeetCode/tree/main/0893-groups-of-special-equivalent-strings/) | Medium |
 | [0912-random-pick-with-weight](https://github.com/martin0327/LeetCode/tree/main/0912-random-pick-with-weight/) | undefined |
 | [0921-spiral-matrix-iii](https://github.com/martin0327/LeetCode/tree/main/0921-spiral-matrix-iii/) | undefined |
 | [1140-stone-game-ii](https://github.com/martin0327/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
@@ -275,6 +276,7 @@
 | [0842-split-array-into-fibonacci-sequence](https://github.com/martin0327/LeetCode/tree/main/0842-split-array-into-fibonacci-sequence/) | Medium |
 | [0856-score-of-parentheses](https://github.com/martin0327/LeetCode/tree/main/0856-score-of-parentheses/) | Medium |
 | [0857-positions-of-large-groups](https://github.com/martin0327/LeetCode/tree/main/0857-positions-of-large-groups/) | undefined |
+| [0893-groups-of-special-equivalent-strings](https://github.com/martin0327/LeetCode/tree/main/0893-groups-of-special-equivalent-strings/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/martin0327/LeetCode/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/martin0327/LeetCode/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/martin0327/LeetCode/tree/main/1189-maximum-number-of-balloons/) | Easy |
@@ -454,6 +456,7 @@
 | [0833-find-and-replace-in-string](https://github.com/martin0327/LeetCode/tree/main/0833-find-and-replace-in-string/) | Medium |
 | [0853-car-fleet](https://github.com/martin0327/LeetCode/tree/main/0853-car-fleet/) | Medium |
 | [0870-advantage-shuffle](https://github.com/martin0327/LeetCode/tree/main/0870-advantage-shuffle/) | Medium |
+| [0893-groups-of-special-equivalent-strings](https://github.com/martin0327/LeetCode/tree/main/0893-groups-of-special-equivalent-strings/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/martin0327/LeetCode/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1340-jump-game-v](https://github.com/martin0327/LeetCode/tree/main/1340-jump-game-v/) | Hard |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/martin0327/LeetCode/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
@@ -547,6 +550,7 @@
 | [0822-card-flipping-game](https://github.com/martin0327/LeetCode/tree/main/0822-card-flipping-game/) | Medium |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/martin0327/LeetCode/tree/main/0828-count-unique-characters-of-all-substrings-of-a-given-string/) | Hard |
 | [0833-find-and-replace-in-string](https://github.com/martin0327/LeetCode/tree/main/0833-find-and-replace-in-string/) | Medium |
+| [0893-groups-of-special-equivalent-strings](https://github.com/martin0327/LeetCode/tree/main/0893-groups-of-special-equivalent-strings/) | Medium |
 | [0913-random-flip-matrix](https://github.com/martin0327/LeetCode/tree/main/0913-random-flip-matrix/) | undefined |
 | [1189-maximum-number-of-balloons](https://github.com/martin0327/LeetCode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/martin0327/LeetCode/tree/main/1331-rank-transform-of-an-array/) | Easy |
