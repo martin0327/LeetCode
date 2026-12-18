@@ -139,6 +139,7 @@
 | [3731-find-missing-elements](https://github.com/martin0327/LeetCode/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/martin0327/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3742-maximum-path-score-in-a-grid](https://github.com/martin0327/LeetCode/tree/main/3742-maximum-path-score-in-a-grid/) | Medium |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/martin0327/LeetCode/tree/main/3765-minimum-cost-to-divide-array-into-subarrays/) | undefined |
 | [3838-weighted-word-mapping](https://github.com/martin0327/LeetCode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3845-maximum-subarray-xor-with-bounded-range](https://github.com/martin0327/LeetCode/tree/main/3845-maximum-subarray-xor-with-bounded-range/) | Hard |
 | [3859-count-subarrays-with-k-distinct-integers](https://github.com/martin0327/LeetCode/tree/main/3859-count-subarrays-with-k-distinct-integers/) | Hard |
@@ -202,6 +203,7 @@
 | [3700-number-of-zigzag-arrays-ii](https://github.com/martin0327/LeetCode/tree/main/3700-number-of-zigzag-arrays-ii/) | Hard |
 | [3742-maximum-path-score-in-a-grid](https://github.com/martin0327/LeetCode/tree/main/3742-maximum-path-score-in-a-grid/) | Medium |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/martin0327/LeetCode/tree/main/3753-total-waviness-of-numbers-in-range-ii/) | Hard |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/martin0327/LeetCode/tree/main/3765-minimum-cost-to-divide-array-into-subarrays/) | undefined |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/martin0327/LeetCode/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3883-count-non-decreasing-arrays-with-given-digit-sums](https://github.com/martin0327/LeetCode/tree/main/3883-count-non-decreasing-arrays-with-given-digit-sums/) | Hard |
 | [3981-jump-game-ix](https://github.com/martin0327/LeetCode/tree/main/3981-jump-game-ix/) | undefined |
@@ -768,6 +770,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/martin0327/LeetCode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3644-minimum-positive-sum-subarray](https://github.com/martin0327/LeetCode/tree/main/3644-minimum-positive-sum-subarray/) | undefined |
 | [3699-number-of-zigzag-arrays-i](https://github.com/martin0327/LeetCode/tree/main/3699-number-of-zigzag-arrays-i/) | Hard |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/martin0327/LeetCode/tree/main/3765-minimum-cost-to-divide-array-into-subarrays/) | undefined |
 | [3845-maximum-subarray-xor-with-bounded-range](https://github.com/martin0327/LeetCode/tree/main/3845-maximum-subarray-xor-with-bounded-range/) | Hard |
 | [3883-count-non-decreasing-arrays-with-given-digit-sums](https://github.com/martin0327/LeetCode/tree/main/3883-count-non-decreasing-arrays-with-given-digit-sums/) | Hard |
 ## Tree
@@ -1071,4 +1074,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0922-possible-bipartition](https://github.com/martin0327/LeetCode/tree/main/0922-possible-bipartition/) | undefined |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/martin0327/LeetCode/tree/main/3765-minimum-cost-to-divide-array-into-subarrays/) | undefined |
 <!---LeetCode Topics End-->
