@@ -2,32 +2,10 @@ template<typename T1, typename T2>
 void chmax(T1 &x, T2 y) { if (x < y) x = y; }
 template<typename T1, typename T2>
 void chmin(T1 &x, T2 y) { if (x > y) x = y; }
-template<typename T>
-void asort(vector<T> &a) {sort(a.begin(), a.end());}
-template<typename T>
-void dsort(vector<T> &a) {sort(a.rbegin(), a.rend());}
-template<typename T>
-void reverse(vector<T> &a) {reverse(a.begin(), a.end());}
-
-template<typename T>
-vector<T> get_unique(vector<T> a) {
-    sort(a.begin(), a.end());
-    a.erase(unique(a.begin(), a.end()), a.end());
-    return a;
-}
-
 
 using ll = long long;
 using vi = vector<ll>;
 using vvi = vector<vi>;
-using pii = pair<ll,ll>;
-using vp = vector<pii>;
-using vvp = vector<vp>;
-using ti3 = tuple<ll,ll,ll>;
-using vti3 = vector<ti3>;
-using vs = vector<string>;
-using vvs = vector<vs>;
-
 const ll inf = 2e18;
 
 struct Line {
@@ -112,7 +90,7 @@ struct LineContainer : deque<Line> {
 
 class Solution {
 public:
-    long long minimumCost(vector<int>& aa, vector<int>& cc, int k) {
+    long long minimumCost(vector<int>& aa, vector<int>& cc, ll k) {
         vi a(aa.begin(), aa.end());
         vi c(cc.begin(), cc.end());
         ll n = a.size();
@@ -125,20 +103,16 @@ public:
         }
         vvi dp(n+1, vi(n+1,inf));
         dp[0][0] = 0;
-        for (int j=1; j<=n; j++) {
+        for (int i=1; i<=n; i++) {
             auto lc = LineContainer();
-
             lc.add(0,0);
-            for (int r=1; r<=n; r++) {
-                chmin(dp[j][r], lc.query(A[r]) + A[r]*C[r] + k*j*C[r]);
-                lc.add(-C[r], dp[j-1][r] - k*j*C[r]);
-                // for (int l=0; l<r; l++) {
-                    // chmin(dp[j][r], dp[j-1][l] + (A[r]+k*j) * (C[r]-C[l]));
-                // }
+            for (int j=1; j<=n; j++) {
+                chmin(dp[i][j], lc.query(A[j]) + C[j]*(A[j] + k*i));
+                lc.add(-C[j], dp[i-1][j] - k*i*C[j]);
             }
         }
         auto ans = inf;
-        for (int j=1; j<=n; j++) chmin(ans, dp[j][n]); 
+        for (int i=1; i<=n; i++) chmin(ans, dp[i][n]); 
         return ans;
     }
 };
