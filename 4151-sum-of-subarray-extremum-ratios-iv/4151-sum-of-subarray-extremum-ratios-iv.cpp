@@ -104,9 +104,9 @@ public:
 
                 ll dr = r - nr + 1;
                 ll dl = nl - l + 1;
-                ll cnt = dr * (i-nl);
+                auto cnt = dl * dr;
+                cnt += dr * (i-nl);
                 cnt += dl * (nr-i);
-                cnt += dr * dl;
                 ans += cnt * y;
 
                 l = nl + 1;
