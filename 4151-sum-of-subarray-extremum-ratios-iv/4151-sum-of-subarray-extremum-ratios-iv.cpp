@@ -69,19 +69,19 @@ public:
         }
         asort(b);
 
-        set<ll> s;
+        set<int> s;
         for (auto [x,i] : b) {
-            ll lim = mx / x;
+            int lim = mx / x;
             auto it = s.lower_bound(i);
             int l = (it == s.begin()) ? 0 : (*prev(it)+1);
             int r = (it == s.end()) ? (n-1) : (*it-1);
-            for (ll y=lim; y>=1; y--) {
+            for (int y=lim; y>=1; y--) {
                 if (l > r) break;
                 int nl=l-1, nr = r+1;
                 {
-                    ll lo = i, hi = r;
+                    int lo = i, hi = r;
                     while (lo <= hi) {
-                        ll mid = (lo+hi)/2;
+                        int mid = (lo+hi)/2;
                         if (spt.query(i,mid) >= y*x) {
                             nr = mid;
                             hi = mid - 1;
@@ -90,9 +90,9 @@ public:
                     }
                 }
                 {
-                    ll lo = l, hi = i;
+                    int lo = l, hi = i;
                     while (lo <= hi) {
-                        ll mid = (lo+hi)/2;
+                        int mid = (lo+hi)/2;
                         if (spt.query(mid,i) >= y*x) {
                             nl = mid;
                             lo = mid + 1;
