@@ -105,24 +105,24 @@ public:
 
                 ll dr = r - nr + 1;
                 ll dl = nl - l + 1;
-                if (dl == 0) {
-                    ll cnt = dr * (i-nl);
-                    ans += cnt * y;
-                    // debug(x,y,l,r,dr);
-                }
-                else if (dr == 0) {
-                    ll cnt = dl * (nr-i);
-                    ans += cnt * y;
-                    // debug(x,y,l,r,dl);
-                }
-                else {
-                    ll cnt = dr * (i-nl);
-                    cnt += dl * (nr-i);
-                    cnt += dr * dl;
+                // if (dl == 0) {
+                //     ll cnt = dr * (i-nl);
+                //     ans += cnt * y;
+                //     // debug(x,y,l,r,dr);
+                // }
+                // else if (dr == 0) {
+                //     ll cnt = dl * (nr-i);
+                //     ans += cnt * y;
+                //     // debug(x,y,l,r,dl);
+                // }
+                // else {
+                ll cnt = dr * (i-nl);
+                cnt += dl * (nr-i);
+                cnt += dr * dl;
 
-                    // debug(x,y,l,r,nl,nr,dl,dr,cnt);
-                    ans += cnt * y;
-                }
+                // debug(x,y,l,r,nl,nr,dl,dr,cnt);
+                ans += cnt * y;
+                // }
                 // debug(ans);
 
                 l = nl + 1;
