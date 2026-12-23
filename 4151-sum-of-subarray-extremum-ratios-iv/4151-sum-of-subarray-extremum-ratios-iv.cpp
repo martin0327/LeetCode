@@ -59,11 +59,10 @@ using vp = vector<pii>;
 
 class Solution {
 public:
-    long long extremumRatioSum(vector<int>& aa) {
-        vi a(aa.begin(), aa.end());
+    long long extremumRatioSum(vector<int>& a) {
         auto mx = *max_element(a.begin(), a.end());
         ll n = a.size(), ans = 0;
-        max_spt<ll> spt(a);
+        max_spt<int> spt(a);
         vp b(n);
         for (int i=0; i<n; i++) {
             b[i] = {a[i],i};
