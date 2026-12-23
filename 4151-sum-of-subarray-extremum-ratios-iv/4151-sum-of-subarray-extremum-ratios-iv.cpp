@@ -79,7 +79,6 @@ public:
             for (ll y=lim; y>=1; y--) {
                 if (l > r) break;
                 int nl=l-1, nr = r+1;
-                // debug(x,y,l,r,nl,nr);
                 {
                     ll lo = i, hi = r;
                     while (lo <= hi) {
@@ -105,80 +104,14 @@ public:
 
                 ll dr = r - nr + 1;
                 ll dl = nl - l + 1;
-                // if (dl == 0) {
-                //     ll cnt = dr * (i-nl);
-                //     ans += cnt * y;
-                //     // debug(x,y,l,r,dr);
-                // }
-                // else if (dr == 0) {
-                //     ll cnt = dl * (nr-i);
-                //     ans += cnt * y;
-                //     // debug(x,y,l,r,dl);
-                // }
-                // else {
                 ll cnt = dr * (i-nl);
                 cnt += dl * (nr-i);
                 cnt += dr * dl;
-
-                // debug(x,y,l,r,nl,nr,dl,dr,cnt);
                 ans += cnt * y;
-                // }
-                // debug(ans);
 
                 l = nl + 1;
                 r = nr - 1;
             }
-            // {
-            //     auto it = s.lower_bound(i);
-            //     ll l = i+1;
-            //     ll r = (it==s.end()) ? (n-1) : (*it-1);
-            //     if (l <= r) {
-            //         ll lim = mx / x;
-            //         for (ll y=lim; y>=1; y--) {
-            //             ll lo = l, hi = r, idx = -1;
-            //             while (lo <= hi) {
-            //                 ll mid = (lo+hi)/2;
-            //                 if (spt.query(l,mid) >= y*x) {
-            //                     idx = mid;
-            //                     hi = mid - 1;
-            //                 }
-            //                 else lo = mid + 1;
-            //             }
-            //             if (idx != -1) {
-            //                 auto delta = y*(r-idx+1);
-            //                 debug(x,y,l,r,idx,delta);
-            //                 ans += y * (r-idx+1);
-            //                 r = idx - 1;
-            //             }
-            //         }
-            //     }
-            // }
-            // {
-            //     auto it = s.lower_bound(i);
-            //     ll l = (it==s.begin()) ? 0 : (*prev(it)+1); 
-            //     ll r = i-1;
-            //     if (l <= r) {
-            //         ll lim = mx / x;
-            //         for (ll y=lim; y>=1; y--) {
-            //             ll lo = l, hi = r, idx = -1;
-            //             while (lo <= hi) {
-            //                 ll mid = (lo+hi)/2;
-            //                 if (spt.query(mid,r) >= y * x) {
-            //                     idx = mid;
-            //                     lo = mid + 1;
-            //                 }
-            //                 else hi = mid - 1;
-            //             }
-            //             if (idx != -1) {
-            //                 auto delta = y*(idx-l+1);
-            //                 debug(x,y,l,r,idx,delta);
-            //                 ans += y * (idx-l+1);
-            //                 l = idx + 1;
-            //             }
-            //         }
-            //     }
-            // }
-
             s.insert(i);
         }
 
