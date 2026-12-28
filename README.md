@@ -76,6 +76,7 @@
 | [0883-projection-area-of-3d-shapes](https://github.com/martin0327/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 | [0892-surface-area-of-3d-shapes](https://github.com/martin0327/LeetCode/tree/main/0892-surface-area-of-3d-shapes/) | Easy |
 | [0893-groups-of-special-equivalent-strings](https://github.com/martin0327/LeetCode/tree/main/0893-groups-of-special-equivalent-strings/) | Medium |
+| [0911-online-election](https://github.com/martin0327/LeetCode/tree/main/0911-online-election/) | Medium |
 | [0912-random-pick-with-weight](https://github.com/martin0327/LeetCode/tree/main/0912-random-pick-with-weight/) | undefined |
 | [0921-spiral-matrix-iii](https://github.com/martin0327/LeetCode/tree/main/0921-spiral-matrix-iii/) | undefined |
 | [1140-stone-game-ii](https://github.com/martin0327/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
@@ -565,6 +566,7 @@
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/martin0327/LeetCode/tree/main/0828-count-unique-characters-of-all-substrings-of-a-given-string/) | Hard |
 | [0833-find-and-replace-in-string](https://github.com/martin0327/LeetCode/tree/main/0833-find-and-replace-in-string/) | Medium |
 | [0893-groups-of-special-equivalent-strings](https://github.com/martin0327/LeetCode/tree/main/0893-groups-of-special-equivalent-strings/) | Medium |
+| [0911-online-election](https://github.com/martin0327/LeetCode/tree/main/0911-online-election/) | Medium |
 | [0913-random-flip-matrix](https://github.com/martin0327/LeetCode/tree/main/0913-random-flip-matrix/) | undefined |
 | [1189-maximum-number-of-balloons](https://github.com/martin0327/LeetCode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/martin0327/LeetCode/tree/main/1331-rank-transform-of-an-array/) | Easy |
@@ -597,6 +599,7 @@
 | [0676-implement-magic-dictionary](https://github.com/martin0327/LeetCode/tree/main/0676-implement-magic-dictionary/) | Medium |
 | [0707-design-linked-list](https://github.com/martin0327/LeetCode/tree/main/0707-design-linked-list/) | Medium |
 | [0715-range-module](https://github.com/martin0327/LeetCode/tree/main/0715-range-module/) | Hard |
+| [0911-online-election](https://github.com/martin0327/LeetCode/tree/main/0911-online-election/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/martin0327/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Randomized
 | Problem Name | Difficulty |
@@ -758,6 +761,7 @@
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/martin0327/LeetCode/tree/main/0793-preimage-size-of-factorial-zeroes-function/) | Hard |
 | [0825-friends-of-appropriate-ages](https://github.com/martin0327/LeetCode/tree/main/0825-friends-of-appropriate-ages/) | Medium |
 | [0882-peak-index-in-a-mountain-array](https://github.com/martin0327/LeetCode/tree/main/0882-peak-index-in-a-mountain-array/) | undefined |
+| [0911-online-election](https://github.com/martin0327/LeetCode/tree/main/0911-online-election/) | Medium |
 | [0912-random-pick-with-weight](https://github.com/martin0327/LeetCode/tree/main/0912-random-pick-with-weight/) | undefined |
 | [3161-block-placement-queries](https://github.com/martin0327/LeetCode/tree/main/3161-block-placement-queries/) | Hard |
 | [3312-sorted-gcd-pair-queries](https://github.com/martin0327/LeetCode/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
