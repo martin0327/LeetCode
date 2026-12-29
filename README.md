@@ -129,6 +129,7 @@
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/martin0327/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/martin0327/LeetCode/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/martin0327/LeetCode/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/martin0327/LeetCode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/martin0327/LeetCode/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/martin0327/LeetCode/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
 | [3576-find-subtree-sizes-after-changes](https://github.com/martin0327/LeetCode/tree/main/3576-find-subtree-sizes-after-changes/) | undefined |
@@ -201,6 +202,7 @@
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/martin0327/LeetCode/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/martin0327/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/martin0327/LeetCode/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/martin0327/LeetCode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/martin0327/LeetCode/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/martin0327/LeetCode/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
 | [3584-find-the-lexicographically-smallest-valid-sequence](https://github.com/martin0327/LeetCode/tree/main/3584-find-the-lexicographically-smallest-valid-sequence/) | undefined |
@@ -708,6 +710,7 @@
 | [0861-flipping-an-image](https://github.com/martin0327/LeetCode/tree/main/0861-flipping-an-image/) | undefined |
 | [1386-cinema-seat-allocation](https://github.com/martin0327/LeetCode/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/martin0327/LeetCode/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/martin0327/LeetCode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/martin0327/LeetCode/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/martin0327/LeetCode/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/martin0327/LeetCode/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
@@ -839,6 +842,7 @@
 | [2076-process-restricted-friend-requests](https://github.com/martin0327/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2685-count-the-number-of-complete-components](https://github.com/martin0327/LeetCode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/martin0327/LeetCode/tree/main/3310-remove-methods-from-project/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/martin0327/LeetCode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/martin0327/LeetCode/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/martin0327/LeetCode/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3887-incremental-even-weighted-cycle-queries](https://github.com/martin0327/LeetCode/tree/main/3887-incremental-even-weighted-cycle-queries/) | Hard |
@@ -937,6 +941,7 @@
 | ------- | ------- |
 | [0851-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
 | [0881-loud-and-rich](https://github.com/martin0327/LeetCode/tree/main/0881-loud-and-rich/) | undefined |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/martin0327/LeetCode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/martin0327/LeetCode/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Shortest Path
 | Problem Name | Difficulty |
@@ -982,6 +987,7 @@
 | [0638-shopping-offers](https://github.com/martin0327/LeetCode/tree/main/0638-shopping-offers/) | Medium |
 | [0691-stickers-to-spell-word](https://github.com/martin0327/LeetCode/tree/main/0691-stickers-to-spell-word/) | Hard |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/martin0327/LeetCode/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/martin0327/LeetCode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
