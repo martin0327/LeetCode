@@ -76,6 +76,7 @@
 | [0883-projection-area-of-3d-shapes](https://github.com/martin0327/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 | [0892-surface-area-of-3d-shapes](https://github.com/martin0327/LeetCode/tree/main/0892-surface-area-of-3d-shapes/) | Easy |
 | [0893-groups-of-special-equivalent-strings](https://github.com/martin0327/LeetCode/tree/main/0893-groups-of-special-equivalent-strings/) | Medium |
+| [0900-rle-iterator](https://github.com/martin0327/LeetCode/tree/main/0900-rle-iterator/) | Medium |
 | [0911-online-election](https://github.com/martin0327/LeetCode/tree/main/0911-online-election/) | Medium |
 | [0912-random-pick-with-weight](https://github.com/martin0327/LeetCode/tree/main/0912-random-pick-with-weight/) | undefined |
 | [0921-spiral-matrix-iii](https://github.com/martin0327/LeetCode/tree/main/0921-spiral-matrix-iii/) | undefined |
@@ -604,6 +605,7 @@
 | [0676-implement-magic-dictionary](https://github.com/martin0327/LeetCode/tree/main/0676-implement-magic-dictionary/) | Medium |
 | [0707-design-linked-list](https://github.com/martin0327/LeetCode/tree/main/0707-design-linked-list/) | Medium |
 | [0715-range-module](https://github.com/martin0327/LeetCode/tree/main/0715-range-module/) | Hard |
+| [0900-rle-iterator](https://github.com/martin0327/LeetCode/tree/main/0900-rle-iterator/) | Medium |
 | [0911-online-election](https://github.com/martin0327/LeetCode/tree/main/0911-online-election/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/martin0327/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Randomized
@@ -866,6 +868,7 @@
 | ------- | ------- |
 | [0811-subdomain-visit-count](https://github.com/martin0327/LeetCode/tree/main/0811-subdomain-visit-count/) | Medium |
 | [0819-most-common-word](https://github.com/martin0327/LeetCode/tree/main/0819-most-common-word/) | Easy |
+| [0900-rle-iterator](https://github.com/martin0327/LeetCode/tree/main/0900-rle-iterator/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/martin0327/LeetCode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [2029-stone-game-ix](https://github.com/martin0327/LeetCode/tree/main/2029-stone-game-ix/) | Medium |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/martin0327/LeetCode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -1109,4 +1112,8 @@
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/martin0327/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/martin0327/LeetCode/tree/main/3765-minimum-cost-to-divide-array-into-subarrays/) | undefined |
+## Iterator
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0900-rle-iterator](https://github.com/martin0327/LeetCode/tree/main/0900-rle-iterator/) | Medium |
 <!---LeetCode Topics End-->
