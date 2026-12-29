@@ -290,6 +290,7 @@
 | [0856-score-of-parentheses](https://github.com/martin0327/LeetCode/tree/main/0856-score-of-parentheses/) | Medium |
 | [0857-positions-of-large-groups](https://github.com/martin0327/LeetCode/tree/main/0857-positions-of-large-groups/) | undefined |
 | [0893-groups-of-special-equivalent-strings](https://github.com/martin0327/LeetCode/tree/main/0893-groups-of-special-equivalent-strings/) | Medium |
+| [0925-long-pressed-name](https://github.com/martin0327/LeetCode/tree/main/0925-long-pressed-name/) | Easy |
 | [0940-distinct-subsequences-ii](https://github.com/martin0327/LeetCode/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/martin0327/LeetCode/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/martin0327/LeetCode/tree/main/1189-maximum-number-of-balloons/) | Easy |
@@ -529,6 +530,7 @@
 | [0861-flipping-an-image](https://github.com/martin0327/LeetCode/tree/main/0861-flipping-an-image/) | undefined |
 | [0870-advantage-shuffle](https://github.com/martin0327/LeetCode/tree/main/0870-advantage-shuffle/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/martin0327/LeetCode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
+| [0925-long-pressed-name](https://github.com/martin0327/LeetCode/tree/main/0925-long-pressed-name/) | Easy |
 | [1861-rotating-the-box](https://github.com/martin0327/LeetCode/tree/main/1861-rotating-the-box/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/martin0327/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/martin0327/LeetCode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
