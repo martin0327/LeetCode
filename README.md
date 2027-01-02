@@ -86,6 +86,7 @@
 | [0937-reorder-data-in-log-files](https://github.com/martin0327/LeetCode/tree/main/0937-reorder-data-in-log-files/) | Medium |
 | [0939-minimum-area-rectangle](https://github.com/martin0327/LeetCode/tree/main/0939-minimum-area-rectangle/) | Medium |
 | [0942-di-string-match](https://github.com/martin0327/LeetCode/tree/main/0942-di-string-match/) | Easy |
+| [0949-largest-time-for-given-digits](https://github.com/martin0327/LeetCode/tree/main/0949-largest-time-for-given-digits/) | Medium |
 | [1140-stone-game-ii](https://github.com/martin0327/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
 | [1260-shift-2d-grid](https://github.com/martin0327/LeetCode/tree/main/1260-shift-2d-grid/) | Easy |
 | [1306-jump-game-iii](https://github.com/martin0327/LeetCode/tree/main/1306-jump-game-iii/) | Medium |
@@ -300,6 +301,7 @@
 | [0937-reorder-data-in-log-files](https://github.com/martin0327/LeetCode/tree/main/0937-reorder-data-in-log-files/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/martin0327/LeetCode/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [0942-di-string-match](https://github.com/martin0327/LeetCode/tree/main/0942-di-string-match/) | Easy |
+| [0949-largest-time-for-given-digits](https://github.com/martin0327/LeetCode/tree/main/0949-largest-time-for-given-digits/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/martin0327/LeetCode/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/martin0327/LeetCode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/martin0327/LeetCode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
@@ -893,6 +895,7 @@
 | [0829-consecutive-numbers-sum](https://github.com/martin0327/LeetCode/tree/main/0829-consecutive-numbers-sum/) | Hard |
 | [0834-ambiguous-coordinates](https://github.com/martin0327/LeetCode/tree/main/0834-ambiguous-coordinates/) | undefined |
 | [0856-consecutive-numbers-sum](https://github.com/martin0327/LeetCode/tree/main/0856-consecutive-numbers-sum/) | undefined |
+| [0949-largest-time-for-given-digits](https://github.com/martin0327/LeetCode/tree/main/0949-largest-time-for-given-digits/) | Medium |
 | [1291-sequential-digits](https://github.com/martin0327/LeetCode/tree/main/1291-sequential-digits/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/martin0327/LeetCode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/martin0327/LeetCode/tree/main/3020-find-the-maximum-number-of-elements-in-subset/) | Medium |
@@ -1023,6 +1026,7 @@
 | [0816-ambiguous-coordinates](https://github.com/martin0327/LeetCode/tree/main/0816-ambiguous-coordinates/) | Medium |
 | [0834-ambiguous-coordinates](https://github.com/martin0327/LeetCode/tree/main/0834-ambiguous-coordinates/) | undefined |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/martin0327/LeetCode/tree/main/0842-split-array-into-fibonacci-sequence/) | Medium |
+| [0949-largest-time-for-given-digits](https://github.com/martin0327/LeetCode/tree/main/0949-largest-time-for-given-digits/) | Medium |
 ## Bitmask
 | Problem Name | Difficulty |
 | ------- | ------- |
