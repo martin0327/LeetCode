@@ -13,10 +13,9 @@ public:
         if (z&1) return false;
         auto f = [&] (vi a) {
             for (int i=1; i<sz; i++) {
-                while (a[i] > 0) {
-                    if (2*i < sz && a[2*i] > 0) {
-                        a[i]--;
-                        a[2*i]--;
+                if (a[i] > 0) {
+                    if (2*i < sz && a[i] <= a[2*i]) {
+                        a[2*i] -= a[i];
                     }
                     else return false;
                 }
