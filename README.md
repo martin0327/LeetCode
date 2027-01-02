@@ -300,6 +300,7 @@
 | [1796-second-largest-digit-in-a-string](https://github.com/martin0327/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/martin0327/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1871-jump-game-vii](https://github.com/martin0327/LeetCode/tree/main/1871-jump-game-vii/) | Medium |
+| [1904-second-largest-digit-in-a-string](https://github.com/martin0327/LeetCode/tree/main/1904-second-largest-digit-in-a-string/) | undefined |
 | [1927-sum-game](https://github.com/martin0327/LeetCode/tree/main/1927-sum-game/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/martin0327/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/martin0327/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -588,6 +589,7 @@
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/martin0327/LeetCode/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/martin0327/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/martin0327/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [1904-second-largest-digit-in-a-string](https://github.com/martin0327/LeetCode/tree/main/1904-second-largest-digit-in-a-string/) | undefined |
 | [2262-total-appeal-of-a-string](https://github.com/martin0327/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/martin0327/LeetCode/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/martin0327/LeetCode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
