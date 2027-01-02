@@ -418,6 +418,7 @@
 | [0774-maximum-depth-of-n-ary-tree](https://github.com/martin0327/LeetCode/tree/main/0774-maximum-depth-of-n-ary-tree/) | undefined |
 | [0919-complete-binary-tree-inserter](https://github.com/martin0327/LeetCode/tree/main/0919-complete-binary-tree-inserter/) | Medium |
 | [0922-possible-bipartition](https://github.com/martin0327/LeetCode/tree/main/0922-possible-bipartition/) | undefined |
+| [0955-complete-binary-tree-inserter](https://github.com/martin0327/LeetCode/tree/main/0955-complete-binary-tree-inserter/) | undefined |
 | [1306-jump-game-iii](https://github.com/martin0327/LeetCode/tree/main/1306-jump-game-iii/) | Medium |
 | [1345-jump-game-iv](https://github.com/martin0327/LeetCode/tree/main/1345-jump-game-iv/) | Hard |
 | [2685-count-the-number-of-complete-components](https://github.com/martin0327/LeetCode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -620,6 +621,7 @@
 | [0900-rle-iterator](https://github.com/martin0327/LeetCode/tree/main/0900-rle-iterator/) | Medium |
 | [0911-online-election](https://github.com/martin0327/LeetCode/tree/main/0911-online-election/) | Medium |
 | [0919-complete-binary-tree-inserter](https://github.com/martin0327/LeetCode/tree/main/0919-complete-binary-tree-inserter/) | Medium |
+| [0955-complete-binary-tree-inserter](https://github.com/martin0327/LeetCode/tree/main/0955-complete-binary-tree-inserter/) | undefined |
 | [1357-apply-discount-every-n-orders](https://github.com/martin0327/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Randomized
 | Problem Name | Difficulty |
@@ -830,6 +832,7 @@
 | [0690-employee-importance](https://github.com/martin0327/LeetCode/tree/main/0690-employee-importance/) | Medium |
 | [0774-maximum-depth-of-n-ary-tree](https://github.com/martin0327/LeetCode/tree/main/0774-maximum-depth-of-n-ary-tree/) | undefined |
 | [0919-complete-binary-tree-inserter](https://github.com/martin0327/LeetCode/tree/main/0919-complete-binary-tree-inserter/) | Medium |
+| [0955-complete-binary-tree-inserter](https://github.com/martin0327/LeetCode/tree/main/0955-complete-binary-tree-inserter/) | undefined |
 | [3331-find-subtree-sizes-after-changes](https://github.com/martin0327/LeetCode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/martin0327/LeetCode/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
 | [3576-find-subtree-sizes-after-changes](https://github.com/martin0327/LeetCode/tree/main/3576-find-subtree-sizes-after-changes/) | undefined |
@@ -845,6 +848,7 @@
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/martin0327/LeetCode/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 | [0687-longest-univalue-path](https://github.com/martin0327/LeetCode/tree/main/0687-longest-univalue-path/) | Medium |
 | [0919-complete-binary-tree-inserter](https://github.com/martin0327/LeetCode/tree/main/0919-complete-binary-tree-inserter/) | Medium |
+| [0955-complete-binary-tree-inserter](https://github.com/martin0327/LeetCode/tree/main/0955-complete-binary-tree-inserter/) | undefined |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
