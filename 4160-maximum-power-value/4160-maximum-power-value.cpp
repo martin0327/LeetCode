@@ -524,8 +524,9 @@ public:
             }
             else hi = mid - 1;
         }
-        res++;
-        mint ans = mint(res).pow(n-res);
+        assert(res != -1);
+        int x = res + 1;
+        mint ans = mint(x).pow(n-x);
         return ans.val();
     }
 };
