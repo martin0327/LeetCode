@@ -624,6 +624,7 @@
 | [0900-rle-iterator](https://github.com/martin0327/LeetCode/tree/main/0900-rle-iterator/) | Medium |
 | [0911-online-election](https://github.com/martin0327/LeetCode/tree/main/0911-online-election/) | Medium |
 | [0919-complete-binary-tree-inserter](https://github.com/martin0327/LeetCode/tree/main/0919-complete-binary-tree-inserter/) | Medium |
+| [0933-number-of-recent-calls](https://github.com/martin0327/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 | [0955-complete-binary-tree-inserter](https://github.com/martin0327/LeetCode/tree/main/0955-complete-binary-tree-inserter/) | undefined |
 | [1357-apply-discount-every-n-orders](https://github.com/martin0327/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Randomized
@@ -913,6 +914,7 @@
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0933-number-of-recent-calls](https://github.com/martin0327/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 | [3845-maximum-subarray-xor-with-bounded-range](https://github.com/martin0327/LeetCode/tree/main/3845-maximum-subarray-xor-with-bounded-range/) | Hard |
 ## Monotonic Queue
 | Problem Name | Difficulty |
@@ -1142,4 +1144,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0900-rle-iterator](https://github.com/martin0327/LeetCode/tree/main/0900-rle-iterator/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0933-number-of-recent-calls](https://github.com/martin0327/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 <!---LeetCode Topics End-->
