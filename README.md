@@ -82,6 +82,7 @@
 | [0921-spiral-matrix-iii](https://github.com/martin0327/LeetCode/tree/main/0921-spiral-matrix-iii/) | undefined |
 | [0922-sort-array-by-parity-ii](https://github.com/martin0327/LeetCode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0929-unique-email-addresses](https://github.com/martin0327/LeetCode/tree/main/0929-unique-email-addresses/) | Easy |
+| [0932-beautiful-array](https://github.com/martin0327/LeetCode/tree/main/0932-beautiful-array/) | Medium |
 | [1140-stone-game-ii](https://github.com/martin0327/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
 | [1260-shift-2d-grid](https://github.com/martin0327/LeetCode/tree/main/1260-shift-2d-grid/) | Easy |
 | [1306-jump-game-iii](https://github.com/martin0327/LeetCode/tree/main/1306-jump-game-iii/) | Medium |
@@ -374,6 +375,7 @@
 | [0892-surface-area-of-3d-shapes](https://github.com/martin0327/LeetCode/tree/main/0892-surface-area-of-3d-shapes/) | Easy |
 | [0912-random-pick-with-weight](https://github.com/martin0327/LeetCode/tree/main/0912-random-pick-with-weight/) | undefined |
 | [0913-random-flip-matrix](https://github.com/martin0327/LeetCode/tree/main/0913-random-flip-matrix/) | undefined |
+| [0932-beautiful-array](https://github.com/martin0327/LeetCode/tree/main/0932-beautiful-array/) | Medium |
 | [1140-stone-game-ii](https://github.com/martin0327/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/martin0327/LeetCode/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1406-stone-game-iii](https://github.com/martin0327/LeetCode/tree/main/1406-stone-game-iii/) | Hard |
@@ -463,6 +465,7 @@
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/martin0327/LeetCode/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
 | [0493-reverse-pairs](https://github.com/martin0327/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
 | [0558-logical-or-of-two-binary-grids-represented-as-quad-trees](https://github.com/martin0327/LeetCode/tree/main/0558-logical-or-of-two-binary-grids-represented-as-quad-trees/) | Medium |
+| [0932-beautiful-array](https://github.com/martin0327/LeetCode/tree/main/0932-beautiful-array/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
