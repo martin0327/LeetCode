@@ -87,6 +87,7 @@
 | [0939-minimum-area-rectangle](https://github.com/martin0327/LeetCode/tree/main/0939-minimum-area-rectangle/) | Medium |
 | [0942-di-string-match](https://github.com/martin0327/LeetCode/tree/main/0942-di-string-match/) | Easy |
 | [0949-largest-time-for-given-digits](https://github.com/martin0327/LeetCode/tree/main/0949-largest-time-for-given-digits/) | Medium |
+| [0954-array-of-doubled-pairs](https://github.com/martin0327/LeetCode/tree/main/0954-array-of-doubled-pairs/) | Medium |
 | [1140-stone-game-ii](https://github.com/martin0327/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
 | [1260-shift-2d-grid](https://github.com/martin0327/LeetCode/tree/main/1260-shift-2d-grid/) | Easy |
 | [1306-jump-game-iii](https://github.com/martin0327/LeetCode/tree/main/1306-jump-game-iii/) | Medium |
@@ -444,6 +445,7 @@
 | [0738-monotone-increasing-digits](https://github.com/martin0327/LeetCode/tree/main/0738-monotone-increasing-digits/) | Medium |
 | [0870-advantage-shuffle](https://github.com/martin0327/LeetCode/tree/main/0870-advantage-shuffle/) | Medium |
 | [0942-di-string-match](https://github.com/martin0327/LeetCode/tree/main/0942-di-string-match/) | Easy |
+| [0954-array-of-doubled-pairs](https://github.com/martin0327/LeetCode/tree/main/0954-array-of-doubled-pairs/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/martin0327/LeetCode/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/martin0327/LeetCode/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/martin0327/LeetCode/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
@@ -497,6 +499,7 @@
 | [0922-sort-array-by-parity-ii](https://github.com/martin0327/LeetCode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0937-reorder-data-in-log-files](https://github.com/martin0327/LeetCode/tree/main/0937-reorder-data-in-log-files/) | Medium |
 | [0939-minimum-area-rectangle](https://github.com/martin0327/LeetCode/tree/main/0939-minimum-area-rectangle/) | Medium |
+| [0954-array-of-doubled-pairs](https://github.com/martin0327/LeetCode/tree/main/0954-array-of-doubled-pairs/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/martin0327/LeetCode/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1340-jump-game-v](https://github.com/martin0327/LeetCode/tree/main/1340-jump-game-v/) | Hard |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/martin0327/LeetCode/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
@@ -599,6 +602,7 @@
 | [0913-random-flip-matrix](https://github.com/martin0327/LeetCode/tree/main/0913-random-flip-matrix/) | undefined |
 | [0929-unique-email-addresses](https://github.com/martin0327/LeetCode/tree/main/0929-unique-email-addresses/) | Easy |
 | [0939-minimum-area-rectangle](https://github.com/martin0327/LeetCode/tree/main/0939-minimum-area-rectangle/) | Medium |
+| [0954-array-of-doubled-pairs](https://github.com/martin0327/LeetCode/tree/main/0954-array-of-doubled-pairs/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/martin0327/LeetCode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/martin0327/LeetCode/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1345-jump-game-iv](https://github.com/martin0327/LeetCode/tree/main/1345-jump-game-iv/) | Hard |
