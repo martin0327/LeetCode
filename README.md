@@ -614,6 +614,7 @@
 | [0676-implement-magic-dictionary](https://github.com/martin0327/LeetCode/tree/main/0676-implement-magic-dictionary/) | Medium |
 | [0707-design-linked-list](https://github.com/martin0327/LeetCode/tree/main/0707-design-linked-list/) | Medium |
 | [0715-range-module](https://github.com/martin0327/LeetCode/tree/main/0715-range-module/) | Hard |
+| [0855-exam-room](https://github.com/martin0327/LeetCode/tree/main/0855-exam-room/) | Medium |
 | [0900-rle-iterator](https://github.com/martin0327/LeetCode/tree/main/0900-rle-iterator/) | Medium |
 | [0911-online-election](https://github.com/martin0327/LeetCode/tree/main/0911-online-election/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/martin0327/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
@@ -674,6 +675,7 @@
 | [0332-reconstruct-itinerary](https://github.com/martin0327/LeetCode/tree/main/0332-reconstruct-itinerary/) | undefined |
 | [0480-sliding-window-median](https://github.com/martin0327/LeetCode/tree/main/0480-sliding-window-median/) | Hard |
 | [0675-cut-off-trees-for-golf-event](https://github.com/martin0327/LeetCode/tree/main/0675-cut-off-trees-for-golf-event/) | Hard |
+| [0855-exam-room](https://github.com/martin0327/LeetCode/tree/main/0855-exam-room/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/martin0327/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1686-stone-game-vi](https://github.com/martin0327/LeetCode/tree/main/1686-stone-game-vi/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/martin0327/LeetCode/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
@@ -969,6 +971,7 @@
 | [0493-reverse-pairs](https://github.com/martin0327/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
 | [0699-falling-squares](https://github.com/martin0327/LeetCode/tree/main/0699-falling-squares/) | Hard |
 | [0715-range-module](https://github.com/martin0327/LeetCode/tree/main/0715-range-module/) | Hard |
+| [0855-exam-room](https://github.com/martin0327/LeetCode/tree/main/0855-exam-room/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/martin0327/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 ## Number Theory
 | Problem Name | Difficulty |
