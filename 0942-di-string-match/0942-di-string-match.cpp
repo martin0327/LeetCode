@@ -12,8 +12,7 @@ public:
                 else b.back().second = i;
             }  
         }
-        for (auto [l,r] : b) {
-            // cout << l << " " << r << endl;
+        for (auto &[l,r] : b) {
             reverse(a.begin()+l, a.begin()+r+2);
         }
         return a;
