@@ -4,10 +4,6 @@ template<typename T1, typename T2>
 void chmin(T1 &x, T2 y) { if (x > y) x = y; }
 using pii = pair<int,int>;
 const int inf = 2e9;
-void debug(vector<int> a) {
-    for (auto x : a ) cout << x << " ";
-    cout << endl;
-}
 class ExamRoom {
 public:
     int n;
@@ -39,8 +35,6 @@ public:
                 chmin(res, t);
             }
             auto [_d, x] = res;
-            // debug(a);
-            // cout << _d << " " << x << endl;
             bool found = false;
             for (int i=0; i<sz; i++) {
                 if (x < a[i]) {
@@ -49,10 +43,8 @@ public:
                     return x;
                 }
             }
-            if (!found) {
-                a.push_back(x);
-                return x;
-            }
+            a.push_back(x);
+            return x;
         }
         assert(false);
         return -1;
