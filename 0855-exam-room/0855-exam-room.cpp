@@ -35,10 +35,8 @@ public:
                 chmin(res, t);
             }
             auto [_d, x] = res;
-            bool found = false;
             for (int i=0; i<sz; i++) {
                 if (x < a[i]) {
-                    found = true;
                     a.insert(a.begin()+i, x);
                     return x;
                 }
