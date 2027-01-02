@@ -84,6 +84,7 @@
 | [0929-unique-email-addresses](https://github.com/martin0327/LeetCode/tree/main/0929-unique-email-addresses/) | Easy |
 | [0932-beautiful-array](https://github.com/martin0327/LeetCode/tree/main/0932-beautiful-array/) | Medium |
 | [0937-reorder-data-in-log-files](https://github.com/martin0327/LeetCode/tree/main/0937-reorder-data-in-log-files/) | Medium |
+| [0939-minimum-area-rectangle](https://github.com/martin0327/LeetCode/tree/main/0939-minimum-area-rectangle/) | Medium |
 | [1140-stone-game-ii](https://github.com/martin0327/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
 | [1260-shift-2d-grid](https://github.com/martin0327/LeetCode/tree/main/1260-shift-2d-grid/) | Easy |
 | [1306-jump-game-iii](https://github.com/martin0327/LeetCode/tree/main/1306-jump-game-iii/) | Medium |
@@ -378,6 +379,7 @@
 | [0912-random-pick-with-weight](https://github.com/martin0327/LeetCode/tree/main/0912-random-pick-with-weight/) | undefined |
 | [0913-random-flip-matrix](https://github.com/martin0327/LeetCode/tree/main/0913-random-flip-matrix/) | undefined |
 | [0932-beautiful-array](https://github.com/martin0327/LeetCode/tree/main/0932-beautiful-array/) | Medium |
+| [0939-minimum-area-rectangle](https://github.com/martin0327/LeetCode/tree/main/0939-minimum-area-rectangle/) | Medium |
 | [1140-stone-game-ii](https://github.com/martin0327/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/martin0327/LeetCode/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1406-stone-game-iii](https://github.com/martin0327/LeetCode/tree/main/1406-stone-game-iii/) | Hard |
@@ -489,6 +491,7 @@
 | [0893-groups-of-special-equivalent-strings](https://github.com/martin0327/LeetCode/tree/main/0893-groups-of-special-equivalent-strings/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/martin0327/LeetCode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0937-reorder-data-in-log-files](https://github.com/martin0327/LeetCode/tree/main/0937-reorder-data-in-log-files/) | Medium |
+| [0939-minimum-area-rectangle](https://github.com/martin0327/LeetCode/tree/main/0939-minimum-area-rectangle/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/martin0327/LeetCode/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1340-jump-game-v](https://github.com/martin0327/LeetCode/tree/main/1340-jump-game-v/) | Hard |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/martin0327/LeetCode/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
@@ -589,6 +592,7 @@
 | [0911-online-election](https://github.com/martin0327/LeetCode/tree/main/0911-online-election/) | Medium |
 | [0913-random-flip-matrix](https://github.com/martin0327/LeetCode/tree/main/0913-random-flip-matrix/) | undefined |
 | [0929-unique-email-addresses](https://github.com/martin0327/LeetCode/tree/main/0929-unique-email-addresses/) | Easy |
+| [0939-minimum-area-rectangle](https://github.com/martin0327/LeetCode/tree/main/0939-minimum-area-rectangle/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/martin0327/LeetCode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/martin0327/LeetCode/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1345-jump-game-iv](https://github.com/martin0327/LeetCode/tree/main/1345-jump-game-iv/) | Hard |
@@ -772,6 +776,7 @@
 | [0836-rectangle-overlap](https://github.com/martin0327/LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
 | [0883-projection-area-of-3d-shapes](https://github.com/martin0327/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 | [0892-surface-area-of-3d-shapes](https://github.com/martin0327/LeetCode/tree/main/0892-surface-area-of-3d-shapes/) | Easy |
+| [0939-minimum-area-rectangle](https://github.com/martin0327/LeetCode/tree/main/0939-minimum-area-rectangle/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/martin0327/LeetCode/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 ## Sweep Line
 | Problem Name | Difficulty |
