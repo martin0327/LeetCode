@@ -85,6 +85,7 @@
 | [0932-beautiful-array](https://github.com/martin0327/LeetCode/tree/main/0932-beautiful-array/) | Medium |
 | [0937-reorder-data-in-log-files](https://github.com/martin0327/LeetCode/tree/main/0937-reorder-data-in-log-files/) | Medium |
 | [0939-minimum-area-rectangle](https://github.com/martin0327/LeetCode/tree/main/0939-minimum-area-rectangle/) | Medium |
+| [0942-di-string-match](https://github.com/martin0327/LeetCode/tree/main/0942-di-string-match/) | Easy |
 | [1140-stone-game-ii](https://github.com/martin0327/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
 | [1260-shift-2d-grid](https://github.com/martin0327/LeetCode/tree/main/1260-shift-2d-grid/) | Easy |
 | [1306-jump-game-iii](https://github.com/martin0327/LeetCode/tree/main/1306-jump-game-iii/) | Medium |
@@ -298,6 +299,7 @@
 | [0929-unique-email-addresses](https://github.com/martin0327/LeetCode/tree/main/0929-unique-email-addresses/) | Easy |
 | [0937-reorder-data-in-log-files](https://github.com/martin0327/LeetCode/tree/main/0937-reorder-data-in-log-files/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/martin0327/LeetCode/tree/main/0940-distinct-subsequences-ii/) | Hard |
+| [0942-di-string-match](https://github.com/martin0327/LeetCode/tree/main/0942-di-string-match/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/martin0327/LeetCode/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/martin0327/LeetCode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/martin0327/LeetCode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
@@ -439,6 +441,7 @@
 | [0410-split-array-largest-sum](https://github.com/martin0327/LeetCode/tree/main/0410-split-array-largest-sum/) | undefined |
 | [0738-monotone-increasing-digits](https://github.com/martin0327/LeetCode/tree/main/0738-monotone-increasing-digits/) | Medium |
 | [0870-advantage-shuffle](https://github.com/martin0327/LeetCode/tree/main/0870-advantage-shuffle/) | Medium |
+| [0942-di-string-match](https://github.com/martin0327/LeetCode/tree/main/0942-di-string-match/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/martin0327/LeetCode/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/martin0327/LeetCode/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/martin0327/LeetCode/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
@@ -546,6 +549,7 @@
 | [0870-advantage-shuffle](https://github.com/martin0327/LeetCode/tree/main/0870-advantage-shuffle/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/martin0327/LeetCode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0925-long-pressed-name](https://github.com/martin0327/LeetCode/tree/main/0925-long-pressed-name/) | Easy |
+| [0942-di-string-match](https://github.com/martin0327/LeetCode/tree/main/0942-di-string-match/) | Easy |
 | [1861-rotating-the-box](https://github.com/martin0327/LeetCode/tree/main/1861-rotating-the-box/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/martin0327/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/martin0327/LeetCode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
